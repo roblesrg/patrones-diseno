@@ -1,0 +1,9 @@
+{
+  "lock": true,
+  "tasks": {
+    "builder": "deno run --allow-env 01-creacionales/01-builder.ts",
+    "builder:watch": "deno run --allow-env --watch 01-creacionales/01-builder.ts",
+    "builder:query": "deno run --allow-env 01-creacionales/01.2-builder.ts",
+    "builder:query:watch": "deno run --allow-env --watch 01-creacionales/01.2-builder.ts"
+  }
+}

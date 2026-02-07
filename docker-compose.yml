@@ -1,0 +1,11 @@
+services:
+  app:
+    build: 
+      context: .
+      dockerfile: Dockerfile
+    image: patrones-diseno:0.1
+    pull_policy: never
+    container_name: patrones-diseno
+    volumes:
+      - .:/app
+    command: ["sleep", "infinity"]
